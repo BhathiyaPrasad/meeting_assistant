@@ -90,10 +90,10 @@ export default function Home() {
             </svg>
           </div>
           <h1 className="text-5xl md:text-6xl font-bold mb-4 tracking-tight">
-            Meeting Note Taker
+            Meeting Note Assistant
           </h1>
           <p className="text-xl md:text-2xl text-white/90 max-w-2xl mx-auto">
-            Transform your meeting transcripts and audio into structured, actionable items
+            Transform your meeting transcripts and audio into structured, actionable items using AI.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3 text-sm">
             <span className="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full">📄 Documents</span>
