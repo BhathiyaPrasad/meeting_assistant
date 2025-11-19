@@ -92,7 +92,7 @@ export default function EmailSender({ actionItems }: EmailSenderProps) {
             value={emails}
             onChange={(e) => setEmails(e.target.value)}
             placeholder="user1@example.com, user2@example.com&#10;or&#10;user1@example.com&#10;user2@example.com"
-            className="w-full px-4 py-4 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 resize-y transition-all duration-200"
+            className="w-full text-black px-4 py-4 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 resize-y transition-all duration-200"
             rows={4}
             disabled={loading}
           />
