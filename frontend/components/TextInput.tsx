@@ -35,7 +35,7 @@ export default function TextInput({ onTextSubmit, loading }: TextInputProps) {
             value={text}
             onChange={(e) => setText(e.target.value)}
             placeholder="Paste your meeting transcript here...&#10;&#10;Example:&#10;John: I'll prepare the report by Friday.&#10;Sarah: I can review the design mockups this week."
-            className="w-full px-4 py-4 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 resize-y min-h-[250px] text-sm leading-relaxed transition-all duration-200"
+            className="w-full text-black px-4 py-4 border-2 border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 resize-y min-h-[250px] text-sm leading-relaxed transition-all duration-200"
             rows={12}
             disabled={loading}
           />
